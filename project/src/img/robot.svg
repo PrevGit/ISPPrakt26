@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="700" height="560" viewBox="0 0 700 560">
+  <title>Шарнирный манипулятор и роликовый конвейер</title>
+  <defs>
+    <linearGradient id="orange" x2="0" y2="1">
+      <stop stop-color="#ffe2b9"/><stop offset=".04" stop-color="#ffab61"/><stop offset=".18" stop-color="#ff8b38"/><stop offset=".54" stop-color="#ff6019"/><stop offset=".86" stop-color="#dd4109"/><stop offset="1" stop-color="#932805"/>
+    </linearGradient>
+    <linearGradient id="body">
+      <stop stop-color="#bb3f09"/><stop offset=".04" stop-color="#fb6824"/><stop offset=".19" stop-color="#ffad6b"/><stop offset=".4" stop-color="#ff7a29"/><stop offset=".64" stop-color="#f55c19"/><stop offset=".9" stop-color="#b73707"/><stop offset="1" stop-color="#812305"/>
+    </linearGradient>
+    <linearGradient id="steel">
+      <stop stop-color="#344963"/><stop offset=".1" stop-color="#859ab2"/><stop offset=".18" stop-color="#f7fcff"/><stop offset=".33" stop-color="#a1b5c8"/><stop offset=".63" stop-color="#60758a"/><stop offset=".91" stop-color="#2a3d54"/><stop offset="1" stop-color="#576e87"/>
+    </linearGradient>
+    <linearGradient id="dark">
+      <stop stop-color="#111c29"/><stop offset=".17" stop-color="#475b70"/><stop offset=".42" stop-color="#263548"/><stop offset=".82" stop-color="#111c2c"/><stop offset="1" stop-color="#1d3046"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2=".7" y2="1">
+      <stop stop-color="#e7f2fc"/><stop offset=".33" stop-color="#9caec2"/><stop offset=".56" stop-color="#445368"/><stop offset=".93" stop-color="#141f30"/><stop offset="1" stop-color="#66819a"/>
+    </linearGradient>
+    <linearGradient id="face" x1=".2" y1="0" x2=".7" y2="1">
+      <stop stop-color="#fff"/><stop offset=".55" stop-color="#c5d6e5"/><stop offset="1" stop-color="#738ba1"/>
+    </linearGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#030c18" stop-opacity=".85"/><stop offset="1" stop-color="#030c18" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="plate" cx=".28" cy=".12" r="1">
+      <stop stop-color="#6e859f"/><stop offset=".4" stop-color="#304359"/><stop offset="1" stop-color="#0e1624"/>
+    </radialGradient>
+    <g id="bolt">
+      <circle r="3.1" fill="#091421" stroke="#bccbd9" stroke-width=".65"/>
+      <path d="M-1.6-.8 0-1.8 1.6-.8V.8L0 1.8-1.6.8Z" fill="#5b7085"/>
+    </g>
+    <g id="hub">
+      <circle r="52" fill="url(#metal)" stroke="#141e2e" stroke-width="2"/>
+      <circle r="47" fill="url(#plate)" stroke="#a9bacb" stroke-width="1.5"/>
+      <circle r="34" fill="#0c1522" stroke="#4b6176" stroke-width="1"/>
+      <circle r="30" fill="url(#metal)" stroke="#18283b"/>
+      <circle r="25" fill="url(#plate)" stroke="#acbecf" stroke-width=".8"/>
+      <circle r="17" fill="#0c1522" stroke="#485d75"/>
+      <circle r="13" fill="url(#metal)"/>
+      <circle r="9" fill="#354a5c" stroke="#a9bacc" stroke-width=".6"/>
+      <path d="m-5-3 5-3 5 3v6L0 6-5 3Z" fill="#101d2d"/>
+      <g id="pair"><use xlink:href="#bolt" y="-40"/><use xlink:href="#bolt" y="40"/></g>
+      <use xlink:href="#pair" transform="rotate(45)"/>
+      <use xlink:href="#pair" transform="rotate(90)"/>
+      <use xlink:href="#pair" transform="rotate(135)"/>
+    </g>
+    <g id="rib">
+      <path d="M0 0v38q13 5 25 0V0" fill="url(#steel)" stroke="#162b40" stroke-width="2"/>
+      <ellipse cx="12.5" cy="0" rx="12.5" ry="3" fill="url(#face)"/>
+      <path d="M2 32q11 4 21 0" fill="none" stroke="#243449"/>
+    </g>
+    <g id="lug"><path d="M-6 2v-6l6-3 6 3v6q-6 3-12 0" fill="url(#steel)" stroke="#111f32"/><path d="m-6-4 6 3 6-3-6-3Z" fill="#c6d6df"/></g>
+    <path id="hose" d="M507 330C659 186 545 116 476 88Q354 29 251 91C183 130 225 157 160 193" fill="none"/>
+    <path id="servo" d="M457 316C402 297 369 262 358 199Q345 123 278 140" fill="none"/>
+    <g id="cross" fill="none" stroke="#c1d9f3" stroke-width="1.4"><path d="M-7 0H7M0-7V7"/></g>
+    <g id="bracket" fill="none" stroke="#ff9a61" stroke-width="2"><path d="M0 17V0h17"/></g>
+  </defs>
+
+  <!-- Осевые линии и траектория поворота -->
+  <g fill="none" stroke="#90b5d7" opacity=".53">
+    <path stroke-dasharray="6 7" d="M52 345H667M488 16V520M154 86V504M362 18V435M58 208H642"/>
+    <path d="M170 321A320 320 0 0 1 556 34M220 345A268 268 0 0 1 651 132M87 244a277 277 0 0 0 404 114" stroke-dasharray="5 6"/>
+    <path d="M617 141a242 242 0 0 1 74 75M245 342a243 243 0 0 1 77-175M355 387a260 260 0 0 1-194-99"/>
+    <path d="M23 493H674M12 451H334M389 518H593M341 508H622"/>
+    <path d="M35 113h83l38 40M581 415l49-49h40M574 288l58-58h38M108 380l-28-28H33"/>
+    <path d="M41 122h40M636 239h34M33 361h24M646 375h24" stroke-width="3"/>
+  </g>
+  <g opacity=".8">
+    <use xlink:href="#cross" x="35" y="208"/><use xlink:href="#cross" x="665" y="345"/>
+    <use xlink:href="#cross" x="648" y="100"/><use xlink:href="#cross" x="362" y="493"/>
+    <use xlink:href="#cross" x="154" y="58"/><use xlink:href="#cross" x="294" y="345"/>
+  </g>
+  <g fill="#ff8646"><circle cx="35" cy="113" r="3"/><circle cx="670" cy="366" r="3"/><circle cx="670" cy="230" r="3"/><circle cx="33" cy="352" r="3"/></g>
+  <ellipse cx="457" cy="493" rx="236" ry="42" fill="url(#shadow)"/>
+  <ellipse cx="156" cy="490" rx="150" ry="22" fill="url(#shadow)"/>
+
+  <!-- Рольганг и заготовка -->
+  <g transform="translate(24 431)">
+    <path d="M16 16H246V61H16z" fill="#141f32"/>
+    <path d="M25 25V59h25V25M214 25V59h25V25" fill="url(#steel)"/>
+    <path d="M0 11 19 0H259L244 11" fill="url(#face)"/>
+    <use xlink:href="#rib" x="15"/><use xlink:href="#rib" x="42"/>
+    <use xlink:href="#rib" x="69"/><use xlink:href="#rib" x="96"/>
+    <use xlink:href="#rib" x="123"/><use xlink:href="#rib" x="150"/>
+    <use xlink:href="#rib" x="177"/><use xlink:href="#rib" x="204"/>
+    <use xlink:href="#rib" x="231"/>
+    <path d="M1 22H251V53H1Z" fill="url(#metal)" stroke="#9bb3c8" stroke-width="1"/>
+    <path d="M251 22 266 10v29l-15 14" fill="#24354b"/>
+    <path d="M1 22 16 11H266L251 22Z" fill="url(#face)"/>
+    <path d="M8 32H242V44H8Z" fill="#1c2a3b"/>
+    <defs><g id="bearing"><circle r="9" fill="#0a1422" stroke="#a0b7cf"/><circle r="7" fill="url(#metal)"/><use xlink:href="#bolt"/></g></defs>
+    <use xlink:href="#bearing" x="18" y="38"/><use xlink:href="#bearing" x="45" y="38"/>
+    <use xlink:href="#bearing" x="72" y="38"/><use xlink:href="#bearing" x="99" y="38"/>
+    <use xlink:href="#bearing" x="126" y="38"/><use xlink:href="#bearing" x="153" y="38"/>
+    <use xlink:href="#bearing" x="180" y="38"/><use xlink:href="#bearing" x="207" y="38"/>
+    <use xlink:href="#bearing" x="234" y="38"/>
+  </g>
+  <g transform="translate(154 423)">
+    <ellipse rx="48" ry="13" cy="6" fill="#101c2a" opacity=".75"/>
+    <path d="M-38-11V4C-38 17 38 17 38 4V-11" fill="url(#steel)" stroke="#172639"/>
+    <ellipse rx="38" ry="10" cy="-11" fill="url(#face)"/>
+    <path d="M-25-37v24c0 11 50 11 50 0v-24" fill="url(#body)" stroke="#a84214"/>
+    <ellipse rx="25" ry="7" cy="-37" fill="#ffa765"/>
+    <ellipse rx="14" ry="4" cy="-37" fill="#3c200e"/>
+    <use xlink:href="#bracket" x="-54" y="-53"/><use xlink:href="#bracket" transform="translate(54 -53) scale(-1 1)"/>
+  </g>
+
+  <!-- Кабельные трассы -->
+  <g stroke-linecap="round">
+    <use xlink:href="#hose" stroke="#091421" stroke-width="21"/>
+    <use xlink:href="#hose" stroke="#455c74" stroke-width="16" stroke-linecap="butt" stroke-dasharray="2 3"/>
+    <use xlink:href="#hose" stroke="#bbd3ec" stroke-width="2" transform="translate(0 -8)" opacity=".55"/>
+    <use xlink:href="#servo" stroke="#0a1727" stroke-width="15"/>
+    <use xlink:href="#servo" stroke="#76899b" stroke-width="12" stroke-linecap="butt" stroke-dasharray="2 3"/>
+    <use xlink:href="#servo" stroke="#99b5cf" stroke-width="1.5" transform="translate(-5 2)" opacity=".7"/>
+  </g>
+
+  <!-- Фланец и основание -->
+  <g transform="translate(488 460)">
+    <path d="M-119 9H119V29L101 41H-101L-119 29Z" fill="url(#dark)" stroke="#758da2"/>
+    <path d="M-119 9 -98-7H97L119 9 101 21H-101Z" fill="url(#face)"/>
+    <path d="M-96 22H96V33H-96Z" fill="#0b1626"/>
+    <use xlink:href="#bolt" x="-88" y="27"/><use xlink:href="#bolt" x="-31" y="27"/>
+    <use xlink:href="#bolt" x="31" y="27"/><use xlink:href="#bolt" x="88" y="27"/>
+    <use xlink:href="#lug" x="-98" y="10"/><use xlink:href="#lug" x="98" y="10"/>
+    <path d="M-76-29H76L91 6C91 21-91 21-91 6Z" fill="url(#body)" stroke="#872c0b"/>
+    <ellipse rx="77" ry="12" cy="-29" fill="url(#orange)"/>
+    <path d="M-76-43H76V-26C76-11-76-11-76-26Z" fill="url(#dark)" stroke="#151e29"/>
+    <path d="M-76-36C-76-20 76-20 76-36" fill="none" stroke="#a9bdd1" stroke-width="3"/>
+    <path d="M-73-114H73L80-42C80-24-80-24-80-42Z" fill="url(#body)" stroke="#8c2e07"/>
+    <path d="M-28-9q28 2 56 0v16q-28 2-56 0Z" fill="#263346"/>
+    <path d="M-20 3h7m4 0h7m4 0h7m4 0h7" stroke="#b6c8d6" stroke-width="5"/>
+    <path d="M-53-66V-43M-48-65V-42M-43-64V-41M53-66V-43M48-65V-42M43-64V-41" stroke="#8f2e08" stroke-width="2"/>
+  </g>
+  <!-- Плечо -->
+  <g transform="translate(362 123) rotate(-29.58)">
+    <path d="M66-5V225" stroke="#131d28" stroke-width="26"/>
+    <path d="M59 12H73V207H59Z" fill="url(#steel)"/>
+    <path d="M51 85H81V244H51Z" fill="url(#dark)" stroke="#111f32"/>
+    <path d="M49 85H83V105H49ZM49 194H83V207H49Z" fill="url(#steel)"/>
+    <path d="M16-15H74V13H16ZM25 196H80V238H25Z" fill="url(#orange)" stroke="#872b06"/>
+    <path d="M-50 13Q-52-44-11-55H20Q57-46 55 10L45 79 58 193 71 233Q77 266 50 292L-56 282Q-78 269-71 232L-49 163-41 64Z" fill="url(#body)" stroke="#852505" stroke-width="1.5"/>
+    <path d="M-42 38-34 74-43 169-62 229" fill="none" stroke="#ffc08a" stroke-width="3"/>
+    <path d="M-24 44H24L33 171 51 228H-51L-31 171Z" fill="#822602" opacity=".8"/>
+    <path d="M-24 44H22L31 168 48 226H-49L-30 170Z" fill="url(#body)"/>
+    <path d="M-25 46-31 170-50 227M-14 186H15" fill="none" stroke="#ffb179" stroke-width="2.5"/>
+    <path d="M-16 82h31v68l-7 11h-25Z" fill="#142439" stroke="#f08b53" stroke-width="1.6"/>
+    <path d="M-8 92v40m7-40v40m7-40v40" stroke="#607990" stroke-width="3"/>
+    <path d="M-11 138H8M-11 144H8M-11 150H8" stroke="#ff7437" stroke-width="2.4"/>
+    <use xlink:href="#bolt" x="-14" y="175"/><use xlink:href="#bolt" x="14" y="175"/>
+  </g>
+  <g transform="translate(488 345)">
+    <circle r="74" fill="url(#orange)" stroke="#ee7b3b" stroke-width="1.3"/>
+    <circle r="66" fill="url(#body)" stroke="#a83108" stroke-width="2"/>
+    <use xlink:href="#hub" transform="scale(1.16)"/>
+    <path d="M-29-61A68 68 0 0 1 36-57" stroke="#ffc89b" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- Узел захвата -->
+  <g transform="translate(154 208)">
+    <path d="M-18 20V55H18V20" fill="url(#steel)" stroke="#102033"/>
+    <path d="M-28 43H28V60H-28Z" fill="url(#dark)" stroke="#152439"/>
+    <path d="M-20 60H20V82H-20Z" fill="url(#body)" stroke="#832308"/>
+    <path d="M-25 81H25V95H-25Z" fill="url(#steel)" stroke="#111d2b"/>
+    <path d="M-45 93H45L49 100V118H-49V100Z" fill="url(#metal)" stroke="#102033"/>
+    <path d="M-43 99H43V111H-43Z" fill="#112036"/>
+    <path d="M-43 115H-23V133L-30 144V163H-40L-47 151V137L-42 129ZM43 115H23V133L30 144V163H40L47 151V137L42 129Z" fill="url(#face)" stroke="#101c29" stroke-width="2"/>
+    <path d="M-32 145v18m64-18v18" stroke="#131e2c" stroke-width="6"/>
+    <path d="M-44 115H-21M21 115H44" stroke="#fc6d28" stroke-width="6"/>
+    <use xlink:href="#bolt" x="-33" y="105"/><use xlink:href="#bolt" x="33" y="105"/>
+    <path d="M-6 105H6" stroke="#fd7332" stroke-width="4"/>
+    <path d="M-34 3C-83 9-67 72-29 54M23 51C59 48 60 98 32 91" fill="none" stroke="#061426" stroke-width="7"/>
+    <path d="M-34 1C-83 7-67 70-29 52M23 49C59 46 60 96 32 89" fill="none" stroke="#617c98" stroke-width="2"/>
+  </g>
+
+  <!-- Предплечье и привод локтя -->
+  <g transform="translate(362 123) rotate(-22.23)">
+    <path d="M12-38H117V39H12Z" fill="url(#dark)" stroke="#0a1828" stroke-width="2"/>
+    <path d="M84-44H133L147-31V30L132 42H84Z" fill="url(#metal)" stroke="#14243a"/>
+    <path d="M91-36H132L142-26V25L132 35H91Z" fill="#21354c"/>
+    <path d="M100-27V27M108-27V27M116-27V27M124-27V27M132-21V21" stroke="#0d1928" stroke-width="4"/>
+    <path d="M80-36V34" stroke="#acbfd0" stroke-width="4"/>
+    <path d="M-222-32-150-38-101-53-48-61 66-60 83-42V41L66 59H-62L-149 37-222 32Z" fill="url(#orange)" stroke="#99350f" stroke-width="1.8"/>
+    <path d="M-219-31-150-37-103-52-49-60H65L81-42" fill="none" stroke="#ffce99" stroke-width="3"/>
+    <path d="M-180 25-130 21-62 47H67L82 35V42L66 59H-64L-145 37-181 33Z" fill="#842808" opacity=".55"/>
+    <path d="M-194-32V32M-161-34V34" stroke="#9e3109" stroke-width="2"/>
+    <path d="M-191-32V32M-158-34V34" stroke="#ffab70" stroke-width="2"/>
+    <path d="M-146-27-82-43H-36V39H-66L-146 18Z" fill="url(#orange)" stroke="#d84c0d" stroke-width="1.3"/>
+    <path d="M-143-26-82-42H-48" stroke="#ffbc86" stroke-width="2" fill="none"/>
+    <path d="M-137-17h47v25h-47Z" fill="#112035"/>
+    <path d="M-131-10h35M-131-4h22M-131 1h16" stroke="#ccdeed" stroke-width="2.5"/>
+    <path d="M-103-3h7v5h-7Z" fill="#fc713b"/>
+    <use xlink:href="#bolt" x="-152" y="-25"/><use xlink:href="#bolt" x="-152" y="23"/>
+    <use xlink:href="#bolt" x="68" y="-39"/><use xlink:href="#bolt" x="68" y="38"/>
+    <path d="M53-49V49" stroke="#ba3b09" stroke-width="2"/>
+    <circle cx="-224.7" cy="0" r="44" fill="url(#orange)" stroke="#ffab6e" stroke-width="1.5"/>
+    <use xlink:href="#hub" transform="translate(-224.7 0) scale(.71)"/>
+  </g>
+  <circle cx="362" cy="123" r="64" fill="url(#orange)" stroke="#ff9e61" stroke-width="2"/>
+  <circle cx="362" cy="123" r="58" fill="url(#body)" stroke="#b3380a" stroke-width="2"/>
+  <use xlink:href="#hub" x="362" y="123"/>
+  <path d="M303 115a59 59 0 0 1 55-51" stroke="#ffc69e" stroke-width="2" fill="none"/>
+</svg>

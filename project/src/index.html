@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>КСП-Автоматика — промышленная автоматизация</title>
+  <link rel="icon" href="img/Vector.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/crm.css">
+</head>
+<body>
+  <div id="landing">
+    <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+      <defs>
+        <symbol id="site-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+        <symbol id="site-user" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a6 6 0 0 1 6-5h4a6 6 0 0 1 6 5v2"/></symbol>
+        <symbol id="site-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+        <symbol id="site-card-s1" viewBox="0 0 24 24"><path d="M2 21V10l7-4v5l6-4v5h7v9Zm16-9V3h3v9M6 16v1m4-1v1m4-1v1m4-1v1"/></symbol>
+        <symbol id="site-card-s2" viewBox="0 0 24 24"><path d="M5 3v9m0 4v5m7-18v4m0 4v10m7-18v10m0 4v4"/><circle cx="5" cy="14" r="2"/><circle cx="12" cy="9" r="2"/><circle cx="19" cy="15" r="2"/></symbol>
+        <symbol id="site-card-s3" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="15" rx="2"/><path d="M5 12h3l2.5-5 3.5 8 2-5h3m-7 8v3m-4 0h8"/></symbol>
+        <symbol id="site-card-s4" viewBox="0 0 24 24"><path d="M21 5v5h-5m-13 9v-5h5m13-4a9 9 0 0 0-17-2m-1 6a9 9 0 0 0 17 2"/></symbol>
+        <symbol id="site-card-s5" viewBox="0 0 24 24"><path d="M12 2 4 5v6q0 7 8 11 8-4 8-11V5ZM8.5 12l2 2 5-5"/></symbol>
+        <symbol id="site-card-s6" viewBox="0 0 24 24"><path d="m1 9 11-6 11 6-11 6ZM5 11v6q7 6 14 0v-6m3-1.5V16"/></symbol>
+        <symbol id="site-card-generic" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+      </defs>
+    </svg>
+    <header class="header">
+      <div class="container header-content">
+        <a class="logo" href="#home">
+          <img src="img/Vector.svg" width="48" height="47" alt="">
+          КСП-Автоматика
+        </a>
+        <nav id="nav" aria-label="Разделы сайта">
+          <a href="#services">Услуги</a>
+          <a href="#about">О компании</a>
+          <a href="#why">Преимущества</a>
+          <a href="#cta">Контакты</a>
+        </nav>
+        <a class="header-phone" href="tel:+74951234567">+7 (495) 123-45-67</a>
+        <a class="cabinet button" href="#/requests">
+          <svg aria-hidden="true"><use href="#site-user"/></svg>Кабинет
+        </a>
+        <button class="burger" id="burger" aria-controls="nav" aria-expanded="false" aria-label="Меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section id="home" class="hero">
+        <div class="container hero-layout">
+          <div class="hero-text">
+            <p class="eyebrow">Инженерные решения</p>
+            <h1>Промышленная<br>автоматизация</h1>
+            <p class="desc">Проектируем и внедряем системы управления оборудованием — от отдельного станка до целой производственной линии.</p>
+            <div class="hero-actions">
+              <button class="btn-consult button accent" data-consult>Получить консультацию <svg aria-hidden="true"><use href="#site-arrow"/></svg></button>
+              <a class="services-link" href="#services">Наши услуги <svg aria-hidden="true"><use href="#site-arrow"/></svg></a>
+            </div>
+          </div>
+          <img class="hero-drawing" src="img/robot.svg" width="700" height="560" alt="Промышленный манипулятор с захватом над деталью на конвейере">
+        </div>
+      </section>
+      <dl class="stats-grid container">
+        <div><dt>Реализованных проектов</dt><dd>300<span>+</span></dd></div>
+        <div><dt>Лет на рынке</dt><dd>15<span>+</span></dd></div>
+        <div><dt>Специалистов в команде</dt><dd>50<span>+</span></dd></div>
+        <div><dt>Техническая поддержка</dt><dd>24<span>/</span>7</dd></div>
+      </dl>
+      <section id="services" class="section services">
+        <div class="container">
+          <p class="eyebrow">Направления работы</p>
+          <h2>Наши услуги</h2>
+          <div id="services-grid" class="services-grid"></div>
+          <p id="services-error" role="alert" hidden></p>
+        </div>
+      </section>
+      <section id="about" class="section">
+        <div class="container about-grid">
+          <div>
+            <p class="eyebrow">О компании</p>
+            <h2>КСП-Автоматика</h2>
+            <p class="about-desc">Мы помогаем промышленным предприятиям управлять производством. Объединяем станки, датчики и контроллеры в единую систему, чтобы операторы видели состояние линии и могли вовремя заметить сбой.</p>
+          </div>
+          <ol class="steps">
+            <li><h3>Проектирование систем</h3><p>Изучаем технологический процесс и составляем техническое задание вместе с инженерами предприятия.</p></li>
+            <li><h3>Интеграция оборудования</h3><p>Подбираем контроллеры, разрабатываем программы и подключаем оборудование линии.</p></li>
+            <li><h3>Диспетчеризация и запуск</h3><p>Выводим показатели на экраны операторов в SCADA-системе. Проверяем работу линии под нагрузкой.</p></li>
+            <li><h3>Техническая поддержка</h3><p>Обучаем сотрудников, проводим диагностику и сопровождаем систему после запуска.</p></li>
+          </ol>
+        </div>
+      </section>
+      <section id="why" class="section">
+        <div class="container about-grid">
+          <div>
+            <p class="eyebrow">Преимущества</p>
+            <h2>Почему выбирают нас</h2>
+          </div>
+          <div class="why-list">
+            <details open>
+              <summary>Полный цикл работ <svg aria-hidden="true"><use href="#site-plus"/></svg></summary>
+              <p>Одна команда ведёт проект от первого обследования до пусконаладки и сервисного обслуживания. Согласуем график работ с производством.</p>
+            </details>
+            <details>
+              <summary>Совместимость с оборудованием <svg aria-hidden="true"><use href="#site-plus"/></svg></summary>
+              <p>Работаем с контроллерами и приводами Siemens, Schneider Electric, ABB и Rockwell Automation. Проверяем совместимость новых модулей с действующей линией до монтажа.</p>
+            </details>
+            <details>
+              <summary>Индивидуальный подход <svg aria-hidden="true"><use href="#site-plus"/></svg></summary>
+              <p>Учитываем планировку цеха, режим работы и доступное время для остановки линии. Подбираем решение под задачу конкретного участка.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section id="cta" class="section cta">
+        <div class="container cta-layout">
+          <div>
+            <p class="eyebrow">Контакты</p>
+            <h2>Обсудим ваш проект?</h2>
+            <div class="contacts">
+              <a href="tel:+74951234567"><img src="icons/phone.svg" width="14" height="14" alt="">+7 (495) 123-45-67</a>
+              <a href="mailto:info@ksp-automatika.ru"><img src="icons/email.svg" width="14" height="11" alt="">info@ksp-automatika.ru</a>
+            </div>
+          </div>
+          <button class="cta-btn button accent" data-consult>Получить консультацию <svg aria-hidden="true"><use href="#site-arrow"/></svg></button>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container">
+        <span>© КСП-Автоматика</span>
+        <a href="#home">Наверх <svg aria-hidden="true"><use href="#site-arrow"/></svg></a>
+      </div>
+    </footer>
+    <dialog id="consult" aria-labelledby="consult-title">
+      <button class="close-consult" type="button" aria-label="Закрыть" data-close><svg aria-hidden="true"><use href="#site-plus"/></svg></button>
+      <form id="consult-form" autocomplete="off">
+        <h2 id="consult-title">Заявка на консультацию</h2>
+        <p>Все поля обязательны.</p>
+        <div class="fields">
+          <label>Организация
+            <input name="name" placeholder="ООО «Механика»" required minlength="2" maxlength="100" autofocus>
+          </label>
+          <label>Контактное лицо
+            <input name="contact" placeholder="Имя и фамилия" required minlength="2" maxlength="80">
+          </label>
+          <label>Телефон
+            <input type="tel" name="phone" placeholder="+7 (900) 000-00-00" required maxlength="32">
+          </label>
+          <label>Электронная почта
+            <input type="email" name="email" placeholder="name@example.com" required maxlength="120">
+          </label>
+          <label class="wide">Услуга
+            <select name="serviceId" required></select>
+          </label>
+          <label class="wide">Тема заявки
+            <input name="subject" placeholder="Например, модернизация упаковочной линии" required minlength="3" maxlength="120">
+          </label>
+          <label class="wide">Описание задачи
+            <textarea name="details" placeholder="Что нужно автоматизировать? Какое оборудование уже есть?" rows="3" required minlength="5" maxlength="2000"></textarea>
+          </label>
+        </div>
+        <p id="consult-error" role="alert" hidden></p>
+        <div class="form-actions">
+          <button type="button" class="button secondary" data-close>Отмена</button>
+          <button type="submit" class="button accent">Отправить заявку <svg aria-hidden="true"><use href="#site-arrow"/></svg></button>
+        </div>
+      </form>
+      <div id="consult-success" hidden>
+        <svg class="success-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12 3 3 6-6"/></svg>
+        <h2 id="success-title" tabindex="-1"></h2>
+        <p>В кабинете можно посмотреть статус заявки и историю изменений.</p>
+        <div class="form-actions">
+          <button type="button" class="button secondary" data-close>Закрыть</button>
+          <a id="open-request" class="button accent" href="#/requests">Открыть в кабинете <svg aria-hidden="true"><use href="#site-arrow"/></svg></a>
+        </div>
+      </div>
+    </dialog>
+  </div>
+  <div id="app" hidden></div>
+  <script src="js/db.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/crm.js"></script>
+</body>
+</html>
